@@ -1,0 +1,4 @@
+pandas~=2.2.3
+torch~=2.7.0
+pyaspeller~=2.0.2
+transformers~=4.51.3
