@@ -1,0 +1,4 @@
+.idea
+
+notebooks/data/first_stage_processed_queries.pickle
+notebooks/data/queries.pickle
